@@ -1,0 +1,12 @@
+{
+  "name": "pi-package",
+  "version": "0.1.0",
+  "description": "A pi package that adds a /clear command to start a fresh session and reload resources.",
+  "keywords": ["pi-package", "pi-extension"],
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
